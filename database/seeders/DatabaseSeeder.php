@@ -242,5 +242,7 @@ Staff: wrap desk and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
